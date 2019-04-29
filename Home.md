@@ -23,4 +23,5 @@ Build using mvn clean package
 run the command java -jar githubapieventdemo and open welcome page link in any browser
 
 Note : If you want to change the API url , please refer application.properties file and change the value for contract.service.url
+
 UI is very basic didn't find time to develop cosmetic look and feel also thought of add JavaScript for field validations again didn't find time.
