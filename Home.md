@@ -18,3 +18,4 @@ Command Line Run
 Build using mvn clean package
 run the command java -jar githubapieventdemo and open welcome page link in any browser
 
+Note : If you want to change the API url , please refer application.properties file and change the value for contract.service.url
