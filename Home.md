@@ -11,7 +11,7 @@ DTO/Entity Mapping) , httpclient (Handle Http calss ), spring-boot-starter-test 
 Application Homepage 
 http://localhost:8080/welcome 
 
-How to run appliation
+How to run application
 Clone the repository https://github.com/mohammad28421/githubapieventdemo.git
 Import in IDE and run main method and open welcome page link in any browser you should able to see the welcome page 
 Command Line Run
